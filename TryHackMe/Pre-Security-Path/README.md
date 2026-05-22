@@ -3,19 +3,11 @@
 This section documents foundational cyberecurity concepts learned from the TryHackMe Pre-Security learning path.
 
 ## Topics Covered in Path
-- Linux Fundamentals
-- Windows and Active Directory Fundamentals
-- Command line
-- Networking
-- Cryptography
-- Exploitation Basics
-- Web Hacking
-- Offensive Security Tooling
-- Defensive Security
-- Security Solutions
-- Defensive Security Tooling
-- OWASP Top 10 (2025)
-  
+- Computer networking and cryptography
+- MS Windows, Active Directory, and Linux basics
+- Offensive security tools and system exploitation
+- Defensive security solutions and tools
+
 ## Skills Practiced
 - Understanding TCP/IP networking
 - Basic enumeration
