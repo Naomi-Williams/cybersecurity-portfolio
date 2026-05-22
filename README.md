@@ -23,7 +23,7 @@ This repository documents my hands-on cybersecurity learning, lab work, Capture 
 - Burp Suite
 - Metasploit
 - Windows Event Viewer
-- 
+  
 ## Repository Sections
 
 ### TryHackMe
