@@ -1,4 +1,4 @@
-# cybersecurity portfolio
+# Cybersecurity Portfolio
 
 Welcome to my Cybersecurity Portfolio!
 
@@ -30,7 +30,7 @@ This repository documents my hands-on cybersecurity learning, lab work, Capture 
 Hands-on guided security labs.
 
 ### HackTheBox
-HackTheBix writeups and exploitation walkthroughs.
+HackTheBox writeups and exploitation walkthroughs.
 
 ### PicoCTF
 Security challenge writeups.
