@@ -38,8 +38,15 @@ Security challenge writeups.
 ### Projects
 Independent cybersecurity labs and investigation.
 
+### Front-End Development
+Progress in learning front-end development languages.
+
+### Scripting
+Progress in learning scripting languages.
+
 ## Current Goal
 Building real-world offensive and defensive security experience through pratical hand-on learning.
+
 
 ## Skills Being Developed
 - Scanning
@@ -48,3 +55,4 @@ Building real-world offensive and defensive security experience through pratical
 - Web Application Security
 - Security Reporting
 - Enumeration
+- scripting
