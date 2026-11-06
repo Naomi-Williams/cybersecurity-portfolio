@@ -38,6 +38,8 @@ Security challenge writeups.
 ### Projects
 Independent cybersecurity labs and investigation.
 
+- [Penetration Testing & Vulnerability Assessment - Metasploitable 2](./metasploitable2-pentest-vulnerability-assessment/README.md) - Hands-on penetration test/vulnerabiliy assessment lab mapped to NIST CSF 2.0, NIST RMF, and CIS
+Controls v8.1. 
 ### Front-End Development
 Progress in learning front-end development languages.
 
