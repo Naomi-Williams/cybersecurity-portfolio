@@ -48,6 +48,8 @@ Progress in learning front-end development languages.
 ### Scripting
 Progress in learning scripting languages.
 
+- [Hello World - Learning Python Programming](https://github.com/naomi-williams/hello-world) - Learning Python syntax, and foundation programming concepts. 
+
 ## Current Goal
 Building real-world offensive and defensive security experience through pratical hand-on learning.
 
