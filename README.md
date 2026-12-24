@@ -81,4 +81,4 @@ I am particularly focused on expanding my experience in:
 - Enterprise security and system administration
 - Web application security
 
-I will continue updating this repository as I complete projects, learn new technologies, and develop additional cybersecurity skills.
+**Note: I will continue updating this repository as I complete projects, learn new technologies, and develop additional cybersecurity skills.**
