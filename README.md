@@ -40,6 +40,7 @@ Security challenge writeups.
 - [Penetration Testing & Vulnerability Assessment - Metasploitable 2](./Projects/Metasploitable2-Pentest-Vulnrtability-Assessment) - Hands-on penetration test/vulnerability assessment lab mapped to NIST CSF 2.0, NIST RMF, and CIS
 Controls v8.1.
 - [Mastering Enterprise Networks](https://github.com/naomi-williams/Mastering-Enterprise-Networks-Labs) - Setting up GNS3 Environment, Building Enterprise Networks, Defending Enterprise Networks, and Attacking Enterprise Networks.
+- [Windows Firewall System Hardening Using Active Directory and Group Policy](https://github.com/Naomi-Williams/Mastering-Enterprise-Networks-Labs/blob/main/Defending-an-Enterprise-Network/System-Hardening-Windows-Firewall/README.md) - The objective of this project was to demonstrate how Active Directory and Group Policy can be used to centrally manage firewall configurations across domain-connected Windows clients
   
 ### Front-End Development
 Progress in learning front-end development languages.
