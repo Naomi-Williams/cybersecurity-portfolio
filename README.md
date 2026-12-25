@@ -36,6 +36,9 @@ Capture The Flag challenges covering areas such as general skills, cryptography,
 ### Projects
 Independent and academic projects demonstrating practical cybersecurity skills, technical configurations, security testing, and documentation.
 
+#### Networking
+- [Dynamic Networking for border ](https://github.com/Naomi-Williams/Mastering-Enterprise-Networks-Labs/tree/main/Building-an-Enterprise-Network/Dynamic-Networking-BGP)
+
 #### Offensive Security
 - [Penetration Testing & Vulnerability Assessment - Metasploitable 2](./Projects/Metasploitable2-Pentest-Vulnrtability-Assessment) Hands-on penetration test/vulnerability assessment lab mapped to NIST CSF 2.0, NIST RMF, and CIS
 Controls v8.1.
